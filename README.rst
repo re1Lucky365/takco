@@ -1,3 +1,4 @@
+evansrobert517@gmail.com
 .. |binder| image:: https://mybinder.org/badge_logo.svg
  :target: https://mybinder.org/v2/gh/karmaresearch/takco/HEAD
 
